@@ -18,7 +18,7 @@ __all__ = ["T", "TypeParams", "is_annotated"]
 
 
 _DTYPE_RE = re.compile(
-    r"^(?P<byteorder>[<|>])?" r"(?P<type>[?bBiufcmMUVOSat])" r"(?P<size>\d+)?$"
+    r"^(?P<byteorder>[<|>])?(?P<type>[?bBiufcmMUVOSat])(?P<size>\d+)?$"
 )
 
 
